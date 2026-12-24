@@ -1,17 +1,17 @@
 # ayah-backgrounds
 
-خلفيات فيديو صامتة لتطبيق «آية» — مقاطع قصيرة (٦–٨ ثوانٍ)، عرض ١٠٨٠، حلقة سلسة، بدون صوت.
+خلفيات فيديو **رأسية** صامتة لتطبيق «آية» — ١٠٨٠×١٩٢٠، ٦–٨ ثوانٍ، حلقة سلسة (crossfade)، بدون صوت.
 
-- `manifest.json` — قائمة الخلفيات: `file` · `name_ar` · `category` · `credit` (+ المصدر والترخيص والأبعاد والمدة والحجم).
-- الملفات في الجذر بنفس الأسماء المذكورة في المانيفست.
-- الفئات: `dark` · `nature` · `light` · `geometric`.
+- `manifest.json` — `file` · `name_ar` · `category` · `credit` · `source` · `license` · `license_url` · `width` · `height` · `duration_s` · `bytes`.
+- الفئات: `dark` (الأكبر) · `nature` · `light` · `geometric`.
+- كل المقاطع رأسية ٩:١٦ — مفيش أي مقطع أفقي في المستودع.
 
 ## الترخيص
 
-كل المقاطع من **Mixkit** بترخيص **Mixkit Free License** — مجاني للاستخدام التجاري وغير التجاري، **بدون نسبة إلزامية**.
-https://mixkit.co/license/#videoFree
+- **Mixkit** — Mixkit Free License: مجاني للاستخدام التجاري، بدون نسبة إلزامية. https://mixkit.co/license/#videoFree
+- **Pexels** — Pexels License: مجاني للاستخدام التجاري، بدون نسبة إلزامية. https://www.pexels.com/license/
 
-الملفات هنا أُعيد ترميزها (قصّ + تصغير إلى ١٠٨٠ + بدون صوت) من الأصل؛ الاسم الأصلي ورابط الصفحة مذكورين في `credit` و`source` بكل عنصر.
+الملفات أُعيد ترميزها (قصّ ٨ ثوانٍ + تحجيم ١٠٨٠×١٩٢٠ + بدون صوت + crossfade للحلقة) من الأصل؛ رابط الصفحة الأصلية في `source` لكل عنصر.
 
 ## الاستخدام
 
